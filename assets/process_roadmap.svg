@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <rect width="1200" height="260" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="600" y="42" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">4-Week Experiment Development Roadmap</text>
+
+  <!-- Connector line -->
+  <line x1="170" y1="138" x2="1030" y2="138" stroke="#0f766e" stroke-width="4" stroke-dasharray="8 6"/>
+
+  <!-- Card 1 -->
+  <g transform="translate(45,76)">
+    <rect width="250" height="145" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+    <rect width="250" height="36" rx="14" fill="#0f766e"/>
+    <rect y="18" width="250" height="18" fill="#0f766e"/>
+    <text x="125" y="24" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">WEEK / EXP 01</text>
+    <text x="125" y="64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Login &amp; Role Routing</text>
+    <text x="125" y="88" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">JWT Auth • Render URL</text>
+    <text x="125" y="106" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Admin / Warden / Room</text>
+    <text x="125" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f766e">main.dart • login_screen.dart</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(332,76)">
+    <rect width="250" height="145" rx="14" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect width="250" height="36" rx="14" fill="#0284c7"/>
+    <rect y="18" width="250" height="18" fill="#0284c7"/>
+    <text x="125" y="24" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">WEEK / EXP 02</text>
+    <text x="125" y="64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Layout &amp; Camera Events</text>
+    <text x="125" y="88" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Rear Camera • Meal Chips</text>
+    <text x="125" y="106" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Torch • Fill-Light • Slider</text>
+    <text x="125" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0284c7">warden &amp; room scan screens</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(618,76)">
+    <rect width="250" height="145" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2"/>
+    <rect width="250" height="36" rx="14" fill="#1e3a8a"/>
+    <rect y="18" width="250" height="18" fill="#1e3a8a"/>
+    <text x="125" y="24" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">WEEK / EXP 03</text>
+    <text x="125" y="64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Database &amp; Sync Layer</text>
+    <text x="125" y="88" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Drift SQLite • Hive Cache</text>
+    <text x="125" y="106" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Delta Sync • GZip • Base64</text>
+    <text x="125" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1e3a8a">app_database • sync_service</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(905,76)">
+    <rect width="250" height="145" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+    <rect width="250" height="36" rx="14" fill="#7c3aed"/>
+    <rect y="18" width="250" height="18" fill="#7c3aed"/>
+    <text x="125" y="24" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">WEEK / EXP 04</text>
+    <text x="125" y="64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Face AI &amp; Night Pipeline</text>
+    <text x="125" y="88" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">ArcFace 128-d • XNNPACK</text>
+    <text x="125" y="106" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Low-Light Gamma + CLAHE</text>
+    <text x="125" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#7c3aed">FastArcFaceGallery (5k+)</text>
+  </g>
+</svg>

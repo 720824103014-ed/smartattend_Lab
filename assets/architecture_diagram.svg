@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+  <rect width="1200" height="380" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="600" y="40" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">SmartAttend System Architecture</text>
+
+  <!-- Client Box -->
+  <g transform="translate(45,75)">
+    <rect width="340" height="255" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+    <rect width="340" height="40" rx="14" fill="#0f766e"/>
+    <rect y="20" width="340" height="20" fill="#0f766e"/>
+    <text x="170" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Flutter Client (Android &amp; Windows)</text>
+    <rect x="20" y="58" width="300" height="42" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="170" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#115e59">Camera Stream • Flash • Fill-Light • Threshold UI</text>
+    <rect x="20" y="112" width="300" height="48" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="170" y="133" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e3a8a">Low-Light Gamma + CLAHE • FaceDetector (fast)</text>
+    <text x="170" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">ArcFace 128-d Worker Isolate + XNNPACK</text>
+    <rect x="20" y="172" width="300" height="36" rx="8" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <text x="170" y="195" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#5b21b6">FastArcFaceGallery (Float32List 1:N Match)</text>
+    <rect x="20" y="218" width="300" height="28" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="170" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">Drift SQLite • Hive Queue • SecureStorage</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <line x1="385" y1="202" x2="465" y2="202" stroke="#0f766e" stroke-width="3"/>
+  <polygon points="465,195 480,202 465,209" fill="#0f766e"/>
+  <text x="432" y="182" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0f766e">HTTPS / JWT</text>
+  <text x="432" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">GZip + Base64</text>
+
+  <!-- Backend Box -->
+  <g transform="translate(480,75)">
+    <rect width="310" height="255" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2.5"/>
+    <rect width="310" height="40" rx="14" fill="#1e3a8a"/>
+    <rect y="20" width="310" height="20" fill="#1e3a8a"/>
+    <text x="155" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">FastAPI Backend (Render)</text>
+    <rect x="20" y="58" width="270" height="38" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="155" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e3a8a">/auth/login • RBAC • /health</text>
+    <rect x="20" y="108" width="270" height="42" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="155" y="134" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#115e59">/sync/bundle (Paged + Compact)</text>
+    <rect x="20" y="162" width="270" height="42" rx="8" fill="#fff7ed" stroke="#fed7aa"/>
+    <text x="155" y="188" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9a3412">/attendance &amp; /api/room-attendance</text>
+    <rect x="20" y="216" width="270" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="155" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">Excel Reports • Audit Logs • GZip</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <line x1="790" y1="202" x2="865" y2="202" stroke="#1e3a8a" stroke-width="3"/>
+  <polygon points="865,195 880,202 865,209" fill="#1e3a8a"/>
+  <text x="835" y="182" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1e3a8a">SSL Pooler</text>
+  <text x="835" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">psycopg v3</text>
+
+  <!-- DB Box -->
+  <g transform="translate(880,75)">
+    <rect width="275" height="255" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/>
+    <rect width="275" height="40" rx="14" fill="#7c3aed"/>
+    <rect y="20" width="275" height="20" fill="#7c3aed"/>
+    <text x="137" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Supabase PostgreSQL</text>
+    <rect x="20" y="60" width="235" height="36" rx="8" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <text x="137" y="83" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#5b21b6">students • campuses • hostels</text>
+    <rect x="20" y="108" width="235" height="42" rx="8" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <text x="137" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#5b21b6">face_templates (128-d ArcFace)</text>
+    <text x="137" y="144" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">Optional pgvector HNSW index</text>
+    <rect x="20" y="162" width="235" height="38" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="137" y="186" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#166534">meal_logs • room_attendance_*</text>
+    <rect x="20" y="212" width="235" height="34" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="137" y="234" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">biometric_configs • audit_logs</text>
+  </g>
+</svg>

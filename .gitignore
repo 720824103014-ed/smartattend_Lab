@@ -1,0 +1,18 @@
+# Build & IDE artifacts
+.dart_tool/
+build/
+.idea/
+.vscode/
+*.iml
+__pycache__/
+.venv/
+
+# Secrets & local data
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+*.log
+student_photos/
+eval_dataset/

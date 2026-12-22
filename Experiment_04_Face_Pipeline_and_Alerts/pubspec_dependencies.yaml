@@ -1,0 +1,9 @@
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.12.1
+  camera_desktop: ^2.0.0
+  face_detection_tflite: ^6.10.1
+  flutter_litert: ^3.9.4
+  image: ^4.2.0
+  permission_handler: ^11.3.1
